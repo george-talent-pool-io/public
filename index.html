@@ -1280,56 +1280,56 @@
                         </div>
 
                         {/* Mobile Dropdown Menu */}
-                        <div className={`md:hidden absolute top-full left-0 w-full bg-slate-900/95 backdrop-blur-xl border-b border-slate-800 shadow-2xl transition-all duration-300 ease-in-out overflow-hidden ${mobileMenuOpen ? 'max-h-96 opacity-100' : 'max-h-0 opacity-0'}`}>
-                            <div className="flex flex-col p-4 space-y-2">
+                        <div className={`md:hidden absolute top-full left-0 w-full bg-slate-900/95 backdrop-blur-xl border-b border-slate-800 shadow-2xl transition-all duration-300 ease-in-out overflow-hidden ${mobileMenuOpen ? 'max-h-[500px] opacity-100' : 'max-h-0 opacity-0'}`}>
+                            <div className="flex flex-col p-3 space-y-1">
                                 <button 
                                     onClick={() => { setShowAIAdoption(true); setMobileMenuOpen(false); }} 
-                                    className="flex items-center gap-4 p-4 rounded-xl hover:bg-slate-800/50 active:bg-slate-800 text-slate-200 transition-all border border-transparent hover:border-slate-700/50"
+                                    className="flex items-center gap-3 py-2.5 px-4 rounded-xl hover:bg-slate-800/50 active:bg-slate-800 text-slate-200 transition-all border border-transparent hover:border-slate-700/50"
                                 >
-                                    <div className="w-10 h-10 rounded-full bg-cyan-500/10 flex items-center justify-center text-cyan-400 shrink-0">
-                                        <LucideIcon name="TrendingUp" size={20} />
+                                    <div className="w-9 h-9 rounded-full bg-cyan-500/10 flex items-center justify-center text-cyan-400 shrink-0">
+                                        <LucideIcon name="TrendingUp" size={18} />
                                     </div>
-                                    <span className="font-bold text-lg">AI Adoption Stages</span>
+                                    <span className="font-bold text-base">AI Adoption Stages</span>
                                 </button>
 
                                 <button 
                                     onClick={() => { setShowVision(true); setMobileMenuOpen(false); }} 
-                                    className="flex items-center gap-4 p-4 rounded-xl hover:bg-slate-800/50 active:bg-slate-800 text-slate-200 transition-all border border-transparent hover:border-slate-700/50"
+                                    className="flex items-center gap-3 py-2.5 px-4 rounded-xl hover:bg-slate-800/50 active:bg-slate-800 text-slate-200 transition-all border border-transparent hover:border-slate-700/50"
                                 >
-                                    <div className="w-10 h-10 rounded-full bg-cyan-500/10 flex items-center justify-center text-cyan-400 shrink-0">
-                                        <LucideIcon name="Eye" size={20} />
+                                    <div className="w-9 h-9 rounded-full bg-cyan-500/10 flex items-center justify-center text-cyan-400 shrink-0">
+                                        <LucideIcon name="Eye" size={18} />
                                     </div>
-                                    <span className="font-bold text-lg">Vision</span>
+                                    <span className="font-bold text-base">Vision</span>
                                 </button>
 
                                 <button 
                                     onClick={() => { setActiveInfoModal('about'); setMobileMenuOpen(false); }} 
-                                    className="flex items-center gap-4 p-4 rounded-xl hover:bg-slate-800/50 active:bg-slate-800 text-slate-200 transition-all border border-transparent hover:border-slate-700/50"
+                                    className="flex items-center gap-3 py-2.5 px-4 rounded-xl hover:bg-slate-800/50 active:bg-slate-800 text-slate-200 transition-all border border-transparent hover:border-slate-700/50"
                                 >
-                                    <div className="w-10 h-10 rounded-full bg-cyan-500/10 flex items-center justify-center text-cyan-400 shrink-0">
-                                        <LucideIcon name="Info" size={20} />
+                                    <div className="w-9 h-9 rounded-full bg-cyan-500/10 flex items-center justify-center text-cyan-400 shrink-0">
+                                        <LucideIcon name="Info" size={18} />
                                     </div>
-                                    <span className="font-bold text-lg">About</span>
+                                    <span className="font-bold text-base">About</span>
                                 </button>
                                 
                                 <button 
                                     onClick={() => { setActiveInfoModal('services'); setMobileMenuOpen(false); }} 
-                                    className="flex items-center gap-4 p-4 rounded-xl hover:bg-slate-800/50 active:bg-slate-800 text-slate-200 transition-all border border-transparent hover:border-slate-700/50"
+                                    className="flex items-center gap-3 py-2.5 px-4 rounded-xl hover:bg-slate-800/50 active:bg-slate-800 text-slate-200 transition-all border border-transparent hover:border-slate-700/50"
                                 >
-                                    <div className="w-10 h-10 rounded-full bg-cyan-500/10 flex items-center justify-center text-cyan-400 shrink-0">
-                                        <LucideIcon name="Briefcase" size={20} />
+                                    <div className="w-9 h-9 rounded-full bg-cyan-500/10 flex items-center justify-center text-cyan-400 shrink-0">
+                                        <LucideIcon name="Briefcase" size={18} />
                                     </div>
-                                    <span className="font-bold text-lg">Services</span>
+                                    <span className="font-bold text-base">Services</span>
                                 </button>
                                 
                                 <button 
                                     onClick={() => { setActiveInfoModal('contact'); setMobileMenuOpen(false); }} 
-                                    className="flex items-center gap-4 p-4 rounded-xl bg-gradient-to-r from-cyan-900/40 to-blue-900/40 border border-cyan-500/30 text-cyan-100 mt-2 active:scale-[0.98] transition-all"
+                                    className="flex items-center gap-3 py-2.5 px-4 rounded-xl bg-gradient-to-r from-cyan-900/40 to-blue-900/40 border border-cyan-500/30 text-cyan-100 active:scale-[0.98] transition-all"
                                 >
-                                    <div className="w-10 h-10 rounded-full bg-cyan-500/20 flex items-center justify-center text-cyan-300 shrink-0">
-                                        <LucideIcon name="Mail" size={20} />
+                                    <div className="w-9 h-9 rounded-full bg-cyan-500/20 flex items-center justify-center text-cyan-300 shrink-0">
+                                        <LucideIcon name="Mail" size={18} />
                                     </div>
-                                    <span className="font-bold text-lg">Contact Us</span>
+                                    <span className="font-bold text-base">Contact Us</span>
                                 </button>
                             </div>
                         </div>
