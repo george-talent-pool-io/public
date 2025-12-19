@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neon Database Demo</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🚀 Neon Database Demo</h1>
+            <p>Connect to your Neon Postgres database and manage items</p>
+        </header>
+
+        <div class="status-bar">
+            <div id="connection-status" class="status-indicator">
+                <span class="status-dot"></span>
+                <span id="status-text">Connecting...</span>
+            </div>
+        </div>
+
+        <div class="main-content">
+            <section class="add-item-section">
+                <h2>Add New Item</h2>
+                <form id="item-form">
+                    <input 
+                        type="text" 
+                        id="item-title" 
+                        placeholder="Item title (required)" 
+                        required
+                    >
+                    <textarea 
+                        id="item-description" 
+                        placeholder="Item description (optional)"
+                        rows="3"
+                    ></textarea>
+                    <button type="submit">Add Item</button>
+                </form>
+            </section>
+
+            <section class="items-section">
+                <h2>Items <span id="items-count">(0)</span></h2>
+                <div id="items-list" class="items-list">
+                    <div class="loading">Loading items...</div>
+                </div>
+            </section>
+        </div>
+    </div>
+
+    <script type="module" src="app.js"></script>
+</body>
+</html>
+

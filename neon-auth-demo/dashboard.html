@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neon Auth Demo - Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header class="dashboard-header">
+            <div class="header-content">
+                <h1>🎉 Welcome to your Dashboard</h1>
+                <button class="logout-btn" onclick="logout()">Logout</button>
+            </div>
+        </header>
+
+        <div class="dashboard-content">
+            <section class="profile-section">
+                <h2>Your Profile</h2>
+                <div class="profile-card" id="profile-card">
+                    <div class="profile-loading">Loading profile...</div>
+                </div>
+            </section>
+
+            <section class="users-section">
+                <h2>All Users <span id="users-count">(0)</span></h2>
+                <p class="section-note">All user profiles stored in Neon database</p>
+                <div class="users-grid" id="users-grid">
+                    <div class="loading">Loading users...</div>
+                </div>
+            </section>
+        </div>
+    </div>
+
+    <div id="notification" class="notification"></div>
+
+    <script src="dashboard.js"></script>
+</body>
+</html>
+
