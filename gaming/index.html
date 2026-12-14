@@ -3,18 +3,19 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Explore three mobile games in development at Talent Pool IO. Browse the main maps and see gameplay from Santa Seek, Water Atlas and Alpine Drift.">
+  <meta name="description" content="Explore concept work from A Thousand Banners and gameplay from Santa Seek, Water Atlas and Alpine Drift at Talent Pool IO.">
   <meta name="theme-color" content="#101e2c">
   <title>Gaming | Talent Pool IO</title>
   <link rel="canonical" href="https://ai.talent-pool.io/gaming/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Mobile games in development | Talent Pool IO">
-  <meta property="og:description" content="Explore three in-game maps and see how each game plays.">
+  <meta property="og:description" content="Explore the art, voices and world studies for A Thousand Banners, alongside gameplay from three projects.">
   <meta property="og:url" content="https://ai.talent-pool.io/gaming/">
   <meta property="og:image" content="https://ai.talent-pool.io/gaming/media/santa-village.webp">
   <meta property="og:image:alt" content="A snowy village filled with winter markets and hidden objects in Santa Seek">
   <link rel="icon" href="../icon-32-transparent.png" sizes="32x32">
   <link rel="stylesheet" href="gaming.css">
+  <link rel="stylesheet" href="banners.css">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -36,11 +37,15 @@
             <h1 id="hero-title">Mobile games<br>in development.</h1>
           </div>
           <div class="hero-summary">
-            <p>We design and build mobile games in Godot. Our current projects span illustrated hidden-object worlds, water puzzles and real-time 3D mountain sports.</p>
+            <p>We design and build mobile games in Godot. Our current projects span illustrated hidden-object worlds, water puzzles, 3D mountain sports and a medieval adventure and strategy concept.</p>
             <a class="hero-link" href="#games">Explore the games <span aria-hidden="true">↓</span></a>
           </div>
         </div>
-        <div class="game-index">
+        <nav class="game-index" aria-label="Projects">
+          <a href="#a-thousand-banners" class="index-card index-banners">
+            <img src="media/banners/aldric.webp" width="512" height="512" alt="">
+            <span class="index-caption"><span><small>Concept &amp; early development</small>A Thousand Banners</span><span aria-hidden="true">↘</span></span>
+          </a>
           <a href="#santa-seek" class="index-card index-santa">
             <img src="media/santa-village.webp" width="1280" height="720" alt="" fetchpriority="high">
             <span class="index-caption"><span><small>Hidden-object adventure</small>Santa Seek</span><span aria-hidden="true">↘</span></span>
@@ -53,13 +58,192 @@
             <img src="media/alpine-obstacle-cover.webp" width="585" height="1266" alt="">
             <span class="index-caption"><span><small>3D mountain sports</small>Alpine Drift</span><span aria-hidden="true">↘</span></span>
           </a>
-        </div>
-        <p class="capture-note">Map tours, gameplay and screenshots captured in playable development builds</p>
+        </nav>
+        <p class="capture-note">Santa Seek, Water Atlas and Alpine Drift footage comes from playable development builds.</p>
       </div>
     </section>
 
     <section id="games" class="portfolio shell" aria-labelledby="portfolio-title">
       <h2 class="visually-hidden" id="portfolio-title">Games in development</h2>
+
+      <article id="a-thousand-banners" class="banners" aria-labelledby="banners-title">
+        <header class="banners-opening">
+          <div class="banners-intro">
+            <p class="eyebrow">Concept &amp; early development</p>
+            <h3 id="banners-title">A Thousand<br> Banners</h3>
+            <p class="banners-pitch">Earn a stronghold. Make your first decision as lord.</p>
+            <p>A medieval adventure and multiplayer strategy concept. Begin with a personal quest, then take your place among neighbouring lords as kingdoms form and supplies grow scarce.</p>
+            <div class="banners-actions">
+              <a class="banners-primary" href="#banners-artwork">View concept artwork <span aria-hidden="true">↓</span></a>
+              <a class="banners-secondary" href="#banners-storycast">Watch StoryCast demo <span aria-hidden="true">↓</span></a>
+            </div>
+          </div>
+          <figure class="banners-cover">
+            <a class="banners-art-link banners-cover-link" data-gallery="characters" href="media/banners/aldric-castle-hall-full.webp" aria-label="Enlarge Lord Aldric in the castle hall">
+              <img src="media/banners/aldric-castle-hall.webp" srcset="media/banners/aldric-castle-hall.webp 680w, media/banners/aldric-castle-hall-full.webp 960w" sizes="(max-width: 832px) 94vw, (max-width: 1312px) 56vw, 720px" width="960" height="512" loading="lazy" alt="Lord Aldric faces forward in an embroidered indigo doublet in a candlelit stone hall">
+            </a>
+            <figcaption><h5>Lord Aldric in the castle hall</h5><p class="banners-kind">Speaking-avatar test still</p></figcaption>
+          </figure>
+        </header>
+
+        <section id="banners-artwork" class="banners-block" aria-labelledby="banners-artwork-title">
+          <h4 id="banners-artwork-title">Character artwork</h4>
+          <div class="banners-gallery">
+            <figure>
+              <a class="banners-art-link" data-gallery="characters" href="media/banners/ranger.webp" aria-label="Enlarge Clockwork Ranger portrait">
+                <img src="media/banners/ranger.webp" width="512" height="512" loading="lazy" alt="A red-haired ranger in brass armour with goggles above her brow">
+              </a>
+              <figcaption>
+                <p class="banners-kind">Hero concept artwork</p>
+                <h5>Clockwork Ranger</h5>
+                <p>The portrait used for the battlements dialogue test.</p>
+                <a class="banners-text-link" href="#banners-ranger-media">Hear her voice and watch the test <span aria-hidden="true">↓</span></a>
+              </figcaption>
+            </figure>
+            <figure>
+              <a class="banners-art-link" data-gallery="characters" href="media/banners/aldric.webp" aria-label="Enlarge Lord Aldric portrait">
+                <img src="media/banners/aldric.webp" width="512" height="512" loading="lazy" alt="A grey-haired lord in embroidered indigo clothing in a candlelit hall">
+              </a>
+              <figcaption>
+                <p class="banners-kind">Hero concept artwork</p>
+                <h5>Lord Aldric</h5>
+                <p>The castle hall portrait used in his spoken command test.</p>
+                <a class="banners-text-link" href="#banners-aldric-media">Hear his voice and watch the test <span aria-hidden="true">↓</span></a>
+              </figcaption>
+            </figure>
+            <figure>
+              <a class="banners-art-link" data-gallery="characters" href="media/banners/ysabel-full.webp" aria-label="Enlarge Lady Ysabel costume and portrait study">
+                <img src="media/banners/ysabel.webp" width="1254" height="1254" loading="lazy" alt="Lady Ysabel’s full-length embroidered green gown beside a close portrait of her braided hair and circlet">
+              </a>
+              <figcaption>
+                <p class="banners-kind">Supporting character design study</p>
+                <h5>Lady Ysabel</h5>
+                <p>Full silhouette and portrait from the medieval cast studies used in StoryCast.</p>
+              </figcaption>
+            </figure>
+            <figure>
+              <a class="banners-art-link" data-gallery="characters" href="media/banners/ranger-3d-full.webp" aria-label="Enlarge Clockwork Ranger model study">
+                <img src="media/banners/ranger-3d.webp" width="1155" height="838" loading="lazy" alt="Clockwork Ranger model sheet with front and rear poses, armour details, a textured head and a sculpt">
+              </a>
+              <figcaption>
+                <p class="banners-kind">Early 3D character study</p>
+                <h5>Clockwork Ranger model</h5>
+                <p>Front and back views of the rebuilt model, with studies of the armour and head.</p>
+              </figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <section class="banners-block" aria-labelledby="banners-dialogue-title">
+          <h4 id="banners-dialogue-title">Voices and speaking avatars</h4>
+          <p class="banners-section-intro">We design a distinct voice profile for each hero, then record a human voice-over for each line. The performer decides how to pronounce names, where to pause and which words to stress.</p>
+          <p class="banners-section-intro">Our voice-to-voice tool adapts the recording to the hero’s voice profile, carrying through the timing and expression of the original performance. The converted track also drives the avatar’s lip movements.</p>
+          <div class="banners-dialogue">
+            <article id="banners-ranger-media" class="banners-media-card" aria-labelledby="banners-ranger-title">
+              <h5 id="banners-ranger-title">Clockwork Ranger</h5>
+              <p class="banners-kind">Speaking-avatar test <span>13.5 sec</span></p>
+              <video controls playsinline preload="none" poster="media/banners/ranger-avatar.webp" width="960" height="512" aria-label="Clockwork Ranger speaking-avatar test">
+                <source src="media/banners/ranger-avatar.mp4" type="video/mp4">
+                <track kind="captions" src="media/banners/ranger-avatar.vtt" srclang="en" label="English">
+              </video>
+              <p>The Ranger’s portrait is animated against the twilight battlements as she warns of approaching rivals.</p>
+              <a class="banners-text-link" href="media/banners/ranger-avatar.mp4">Open Ranger video file</a>
+              <div class="banners-audio">
+                <p class="banners-kind">Audio-to-audio voice study <span>13.5 sec</span></p>
+                <audio controls preload="none" aria-label="Listen to the Clockwork Ranger audio-to-audio voice study">
+                  <source src="media/banners/ranger-voice.mp3" type="audio/mpeg">
+                  <a href="media/banners/ranger-voice.mp3">Open Ranger voice file</a>
+                </audio>
+              </div>
+              <details>
+                <summary>Dialogue transcript</summary>
+                <p>Rival banners are massing beyond the ridge, and the northern road will be cut by dusk. Ready the garrison, bar the strong gate, and hold the walls until our lord gives the signal.</p>
+              </details>
+            </article>
+            <article id="banners-aldric-media" class="banners-media-card" aria-labelledby="banners-aldric-title">
+              <h5 id="banners-aldric-title">Lord Aldric</h5>
+              <p class="banners-kind">Speaking-avatar test <span>15 sec</span></p>
+              <video controls playsinline preload="none" poster="media/banners/aldric-avatar.webp" width="960" height="512" aria-label="Lord Aldric speaking-avatar test">
+                <source src="media/banners/aldric-avatar.mp4" type="video/mp4">
+                <track kind="captions" src="media/banners/aldric-avatar.vtt" srclang="en" label="English">
+              </video>
+              <p>Aldric’s portrait is animated in the castle hall as he gives the signal to defend the stronghold.</p>
+              <a class="banners-text-link" href="media/banners/aldric-avatar.mp4">Open Aldric video file</a>
+              <div class="banners-audio">
+                <p class="banners-kind">Audio-to-audio voice study <span>15 sec</span></p>
+                <audio controls preload="none" aria-label="Listen to the Lord Aldric audio-to-audio voice study">
+                  <source src="media/banners/aldric-voice.mp3" type="audio/mpeg">
+                  <a href="media/banners/aldric-voice.mp3">Open Aldric voice file</a>
+                </audio>
+              </div>
+              <details>
+                <summary>Dialogue transcript</summary>
+                <p>Our scouts have done their duty, and the northern wall stands firm. Sound the horn, raise the stronghold banner, and loose every bow at my command. Give it a signal.</p>
+              </details>
+            </article>
+          </div>
+        </section>
+
+        <section id="banners-storycast" class="banners-block banners-storycast" aria-labelledby="banners-storycast-title">
+          <div class="banners-storycast-copy">
+            <p class="eyebrow">Production tool demonstration</p>
+            <h4 id="banners-storycast-title">StoryCast</h4>
+            <p>StoryCast is a separate scene-staging experiment. This recording follows Clockwork Ranger through the painted Nursery grounds, from the cottage door to a practice range and back.</p>
+            <p>Midway through the recording, StoryCast zooms into the practice range for a closer view of the Ranger’s movement and the painted scene.</p>
+            <details>
+              <summary>Scene description</summary>
+              <p>In the StoryCast interface, the Nursery door opens and the Ranger follows the meadow path. She collects her gear at the practice range. The camera zooms in as she practises, then returns to the wide view before she puts back her gear and runs to the cottage. The recording is silent.</p>
+            </details>
+          </div>
+          <figure class="banners-storycast-film">
+            <video controls playsinline preload="none" poster="media/banners/storycast.webp" width="1200" height="702" aria-label="StoryCast scene-staging demonstration in the Nursery grounds">
+              <source src="media/banners/storycast.mp4" type="video/mp4">
+              <track kind="captions" src="media/banners/storycast.vtt" srclang="en" label="English">
+            </video>
+            <figcaption>
+              <span>Nursery grounds rehearsal · 50 sec · silent</span>
+              <a class="banners-text-link" href="media/banners/storycast.mp4">Open StoryCast video file</a>
+            </figcaption>
+          </figure>
+        </section>
+
+        <section class="banners-block" aria-labelledby="banners-world-title">
+          <h4 id="banners-world-title">Maps and worldbuilding</h4>
+          <div class="banners-gallery banners-map-gallery">
+            <figure>
+              <a class="banners-art-link" data-gallery="world" href="media/banners/nursery-full.webp" aria-label="Enlarge the Nursery grounds map">
+                <img src="media/banners/nursery.webp" width="2525" height="1265" loading="lazy" alt="Wide painted map of a red-roofed cottage, walled garden, winding path and a bridge over a stream">
+              </a>
+              <figcaption>
+                <p class="banners-kind">Supporting map study</p>
+                <h5>Nursery grounds</h5>
+                <p>The illustrated cottage, garden, bridge and river from the StoryCast test scene.</p>
+              </figcaption>
+            </figure>
+            <figure>
+              <a class="banners-art-link" data-gallery="world" href="media/banners/stronghold-full.webp" aria-label="Enlarge Stronghold under siege">
+                <img src="media/banners/stronghold.webp" width="1376" height="768" loading="lazy" alt="Stone walls, banners and a crowded approach to a stronghold at twilight">
+              </a>
+              <figcaption>
+                <p class="banners-kind">Environment concept</p>
+                <h5>Stronghold under siege</h5>
+                <p>A Thousand Banners scene study of a fortified gate and its approach at dusk.</p>
+              </figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <section class="banners-block banners-vision" aria-labelledby="banners-vision-title">
+          <h4 id="banners-vision-title">The planned journey</h4>
+          <ol>
+            <li><h5>The Rise of the Lords</h5><p>Choose a hero, complete a personal adventure and earn leadership of a city or stronghold.</p></li>
+            <li><h5>A Kingdom Forged</h5><p>Meet rival and allied player-lords, trade, cooperate and compete as kingdoms form.</p></li>
+            <li><h5>The Age of Survival</h5><p>Guide a kingdom through dwindling supplies and decide how to protect its people.</p></li>
+          </ol>
+          <p><strong>First prototype scope.</strong> A bounded hero adventure, the handover of a stronghold, a first decision as ruler and one interaction with a neighbouring player.</p>
+        </section>
+
+      </article>
 
       <article id="santa-seek" class="game santa" aria-labelledby="santa-title">
         <div class="game-text">
@@ -268,15 +452,21 @@
       <a href="../">Talent Pool homepage <span aria-hidden="true">↗</span></a>
     </div>
   </footer>
-  <script>
-    const clips = document.querySelectorAll("video");
-    for (const clip of clips) {
-      clip.addEventListener("play", () => {
-        for (const other of clips) {
-          if (other !== clip && !other.paused) other.pause();
-        }
-      });
-    }
-  </script>
+  <dialog class="banners-viewer" aria-labelledby="banners-viewer-title">
+    <div class="banners-viewer-head">
+      <h2 id="banners-viewer-title">Artwork detail</h2>
+      <button type="button" data-viewer="close" autofocus>Close <span aria-hidden="true">×</span></button>
+    </div>
+    <div class="banners-viewer-canvas" tabindex="0" aria-label="Artwork detail. Scroll to pan when zoomed.">
+      <img alt="">
+    </div>
+    <p class="banners-viewer-caption" aria-live="polite"></p>
+    <div class="banners-viewer-tools">
+      <button type="button" data-viewer="previous" aria-label="Previous artwork">← <span>Previous</span></button>
+      <button type="button" data-viewer="zoom" aria-pressed="false">Zoom in</button>
+      <button type="button" data-viewer="next" aria-label="Next artwork"><span>Next</span> →</button>
+    </div>
+  </dialog>
+  <script src="gaming.js" defer></script>
 </body>
 </html>

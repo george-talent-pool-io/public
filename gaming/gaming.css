@@ -56,16 +56,17 @@ img, video { display: block; max-width: 100%; }
 .hero-link { display: inline-flex; align-items: center; gap: .65rem; color: var(--seafoam); min-height: 2.75rem; margin-top: .7rem; text-underline-offset: .35em; font-weight: 675; }
 .hero-link:hover { color: white; }
 
-.game-index { display: grid; grid-template-columns: 1.33fr 1fr 1fr; gap: .75rem; }
-.index-card { position: relative; isolation: isolate; display: flex; align-items: end; min-width: 0; height: clamp(13rem, 23vw, 22rem); border: 1px solid #ffffff45; overflow: hidden; background: #244253; border-radius: .6rem; text-decoration: none; }
+.game-index { display: grid; grid-template-columns: 1.35fr repeat(3, minmax(0, 1fr)); gap: .75rem; }
+.index-card { position: relative; isolation: isolate; display: flex; align-items: end; min-width: 0; height: clamp(12.5rem, 20vw, 18rem); border: 1px solid #ffffff45; overflow: hidden; background: #244253; border-radius: .6rem; text-decoration: none; }
 .index-card::after { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(180deg, transparent 44%, #0d182b9e 68%, #08111cf5); }
 .index-card > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: -2; transition: transform .45s ease; }
 .index-card:hover img { transform: scale(1.045); }
+.index-banners img { object-position: center 37%; }
 .index-santa img { object-position: 45% 49%; transform: scale(1.15); }
 .index-santa:hover img { transform: scale(1.19); }
 .index-water img { object-position: center 35%; }
 .index-alpine img { object-position: center 52%; }
-.index-caption { width: 100%; padding: 1.15rem 1.25rem; display: flex; justify-content: space-between; align-items: flex-end; gap: .4rem; font: 400 clamp(1.3rem, 2.8vw, 2.35rem)/1.06 var(--serif); letter-spacing: -.02em; }
+.index-caption { width: 100%; padding: 1.15rem 1.25rem; display: flex; justify-content: space-between; align-items: flex-end; gap: .4rem; font: 400 clamp(1.24rem, 2.4vw, 2.08rem)/1.06 var(--serif); letter-spacing: -.02em; }
 .index-caption small { display: block; margin-bottom: .42rem; color: #dbe8e6; font: 620 clamp(.62rem, .9vw, .75rem)/1.2 var(--sans); letter-spacing: .015em; }
 .index-caption span[aria-hidden] { color: var(--seafoam); font: 500 1.15rem/1.2 var(--sans); }
 .capture-note { color: #bfcacb; margin-top: .95rem; font-size: .76rem; }
@@ -136,7 +137,7 @@ main { background: var(--paper); }
   .hero-intro { grid-template-columns: 1fr; gap: 1.2rem; }
   .hero h1 { font-size: clamp(3.05rem, 9vw, 5.4rem); }
   .hero-summary { max-width: 32rem; }
-  .game-index { grid-template-columns: 1.2fr 1fr 1fr; gap: .52rem; }
+  .game-index { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .52rem; }
   .index-caption { padding: .78rem .68rem; }
   .game-text > p:not([class]), .implementation p { max-width: 59ch; }
 }
@@ -145,9 +146,7 @@ main { background: var(--paper); }
   .header-inner { min-height: 3.65rem; }
   .site-header nav { font-size: .8rem; gap: .85rem; }
   .hero-inner { padding-top: 2.5rem; }
-  .game-index { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .index-card { height: 10rem; }
-  .index-santa { grid-column: 1 / -1; height: 10.3rem; }
+  .index-card { height: 9rem; }
   .index-caption { font-size: 1.43rem; }
   .index-santa img { object-position: center 46%; }
   .game-media { grid-template-columns: 1fr; }
