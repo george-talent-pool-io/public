@@ -16,6 +16,7 @@
   <link rel="icon" href="../icon-32-transparent.png" sizes="32x32">
   <link rel="stylesheet" href="gaming.css">
   <link rel="stylesheet" href="banners.css">
+  <link rel="stylesheet" href="worldbuilding.css">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -208,7 +209,10 @@
         </section>
 
         <section class="banners-block" aria-labelledby="banners-world-title">
-          <h4 id="banners-world-title">Maps and worldbuilding</h4>
+          <div class="worldbuilding-nav">
+            <h4 id="banners-world-title">Maps and worldbuilding</h4>
+            <a class="banners-text-link" href="#maps-and-domains">How we build maps and domains <span aria-hidden="true">↓</span></a>
+          </div>
           <div class="banners-gallery banners-map-gallery">
             <figure>
               <a class="banners-art-link" data-gallery="world" href="media/banners/nursery-full.webp" aria-label="Enlarge the Nursery grounds map">
@@ -231,6 +235,144 @@
               </figcaption>
             </figure>
           </div>
+        </section>
+
+        <section id="maps-and-domains" class="banners-block worldbuilding" aria-labelledby="worldbuilding-title">
+          <header class="worldbuilding-intro">
+            <p class="eyebrow">A Thousand Banners</p>
+            <h4 id="worldbuilding-title">Building the world: maps and domains</h4>
+            <p>A road crosses the moat at the south gate and continues into a region of fields, villages and water. The stronghold study gives us a place to work from as we design the move from a first-person adventure to governing a stronghold.</p>
+          </header>
+
+          <figure class="worldbuilding-region">
+            <a class="banners-art-link" data-gallery="stronghold-workflow" href="media/worldbuilding/stronghold-region-full.webp" aria-label="Enlarge the full stronghold region">
+              <img src="media/worldbuilding/stronghold-region.webp" srcset="media/worldbuilding/stronghold-region.webp 1160w, media/worldbuilding/stronghold-region-full.webp 4096w" sizes="(max-width: 832px) 94vw, 1232px" width="4096" height="2496" loading="lazy" decoding="async" alt="Wide illustrated region with a walled stronghold, south gate and approach road, fields, a lake, mountains and an eastern coast">
+            </a>
+            <figcaption>
+              <p class="banners-kind">Exported map study</p>
+              <h5>The stronghold region</h5>
+              <p>The saved Direct Image Map Creator world contains 2,496 base tiles. The south gate sits on the perimeter wall at the end of the approach road. The lake and harbour anchor the eastern side of the region.</p>
+            </figcaption>
+          </figure>
+
+          <section class="worldbuilding-block" aria-labelledby="worldbuilding-workflow-title">
+            <h5 class="worldbuilding-heading" id="worldbuilding-workflow-title">From painted reference to map preview</h5>
+            <div class="banners-gallery worldbuilding-stages">
+              <figure>
+                <a class="banners-art-link" data-gallery="stronghold-workflow" href="media/banners/nursery-full.webp" aria-label="Enlarge the Nursery reference artwork">
+                  <img src="media/banners/nursery.webp" width="2525" height="1265" loading="lazy" decoding="async" alt="The Nursery cottage, garden and footbridge in the illustrated source scene">
+                </a>
+                <figcaption>
+                  <p class="banners-kind">Retained source artwork</p>
+                  <h5>Start from the Nursery</h5>
+                  <p>The cottage, paths and bridge establish the look and scale. The regional design carries that artwork into a larger landscape.</p>
+                </figcaption>
+              </figure>
+              <figure>
+                <a class="banners-art-link" data-gallery="stronghold-workflow" href="media/worldbuilding/gate-design-full.webp" aria-label="Enlarge the south gate Design view">
+                  <img src="media/worldbuilding/gate-design.webp" width="1440" height="900" loading="lazy" decoding="async" alt="The south gate and nearby artwork on the Direct Image Map Creator Design grid, with one tile outlined">
+                </a>
+                <figcaption>
+                  <p class="banners-kind">Working authoring tool</p>
+                  <h5>Place and review tiles</h5>
+                  <p>We specify where the road, moat and wall meet. Neighbouring artwork guides AI-assisted tile edits. We review candidates and repair visible joins.</p>
+                </figcaption>
+              </figure>
+              <figure>
+                <a class="banners-art-link" data-gallery="stronghold-workflow" href="media/worldbuilding/gate-detail-full.webp" aria-label="Enlarge the exported south gate detail">
+                  <img src="media/worldbuilding/gate-detail.webp" width="1800" height="1280" loading="lazy" decoding="async" alt="Exported south gate detail showing the portcullis, towers, banners and the path inside the wall">
+                </a>
+                <figcaption>
+                  <p class="banners-kind">Packaged 2D artwork</p>
+                  <h5>Keep one set of coordinates</h5>
+                  <p>The export records each tile’s position and available detail. The gate, its approach and nearby artwork keep their alignment when the view changes scale.</p>
+                </figcaption>
+              </figure>
+              <figure>
+                <a class="banners-art-link" data-gallery="stronghold-workflow" href="media/worldbuilding/preview-lake-full.webp" aria-label="Enlarge the lake in the Godot Preview">
+                  <img src="media/worldbuilding/preview-lake.webp" width="1440" height="900" loading="lazy" decoding="async" alt="The stronghold region’s lake and east perimeter wall in the Direct Image Map Creator preview">
+                </a>
+                <figcaption>
+                  <p class="banners-kind">Recorded tool view</p>
+                  <h5>Load detail in view</h5>
+                  <p>The Godot preview moves from the overview to nearby tiles as you zoom. Finer authored artwork is available in selected areas.</p>
+                </figcaption>
+              </figure>
+            </div>
+          </section>
+
+          <section class="worldbuilding-block worldbuilding-inspect" aria-labelledby="worldbuilding-inspect-title">
+            <div class="worldbuilding-inspect-copy">
+              <h5 class="worldbuilding-heading" id="worldbuilding-inspect-title">Inspect the south gate</h5>
+              <p>The towers, moat and road span several tiles. Turn on the tile grid to see where the images meet. Both views show the same crop of the saved map.</p>
+              <p>The grid marks exported image tiles. The roads and walls are visible landmarks for planning the adventure. Walkable areas, collision and interactions for the stronghold remain planned.</p>
+              <details>
+                <summary>How the export works</summary>
+                <p>The base artwork is cut into reusable square pages. Small image borders help joins remain clean when pages are filtered. The package also carries registered detail for parts of the world, so the preview can load finer artwork where it exists as the camera moves closer.</p>
+              </details>
+            </div>
+
+            <div class="worldbuilding-comparison">
+              <fieldset class="worldbuilding-controls">
+                <legend>South gate view</legend>
+                <label><input type="radio" name="south-gate-layer" id="south-gate-art" checked><span>Artwork</span></label>
+                <label><input type="radio" name="south-gate-layer" id="south-gate-grid"><span>Tile grid</span></label>
+              </fieldset>
+              <figure class="worldbuilding-gate-art">
+                <a class="banners-art-link" data-gallery="stronghold-gate" href="media/worldbuilding/south-gate-full.webp" aria-label="Enlarge south gate artwork">
+                  <img src="media/worldbuilding/south-gate.webp" width="2560" height="1600" loading="lazy" decoding="async" alt="South gate artwork showing two towers and the gatehouse between the moat and the inland road">
+                </a>
+                <figcaption>
+                  <h5>South castle gate</h5>
+                  <p>Registered artwork from the exported map.</p>
+                </figcaption>
+              </figure>
+              <figure class="worldbuilding-gate-grid">
+                <a class="banners-art-link" data-gallery="stronghold-gate" href="media/worldbuilding/south-gate-grid-full.webp" aria-label="Enlarge the south gate with tile grid">
+                  <img src="media/worldbuilding/south-gate-grid.webp" width="2560" height="1600" loading="lazy" decoding="async" alt="Identical south gate artwork with guide lines where the original image tiles meet">
+                </a>
+                <figcaption>
+                  <h5>South castle gate, tile grid</h5>
+                  <p>Guide lines drawn at the exported artwork’s tile boundaries.</p>
+                </figcaption>
+              </figure>
+            </div>
+          </section>
+
+          <section class="worldbuilding-block banners-storycast worldbuilding-film" aria-labelledby="worldbuilding-video-title">
+            <div class="banners-storycast-copy">
+              <p class="eyebrow">Recorded tool demonstration</p>
+              <h5 class="worldbuilding-heading" id="worldbuilding-video-title">Explore the stronghold map</h5>
+              <p>The Direct Image Map Creator preview starts with the entire region, closes in on the south castle gate and pans to the Great Lake and east wall before returning to the overview.</p>
+              <details>
+                <summary>Scene description</summary>
+                <p>The wide view shows mountains framing the enclosed lands and the coast to the east. As the camera approaches the south gate, the road, moat and gatehouse come into view. The preview then follows the wall to the lake and harbour. The recording is silent.</p>
+              </details>
+            </div>
+            <figure class="banners-storycast-film">
+              <video controls playsinline preload="none" poster="media/worldbuilding/map-preview.webp" width="1200" height="750" aria-label="Direct Image Map Creator stronghold preview recording">
+                <source src="media/worldbuilding/map-preview.mp4" type="video/mp4">
+                <track kind="captions" src="media/worldbuilding/map-preview.vtt" srclang="en" label="English">
+              </video>
+              <figcaption>
+                <span>Stronghold preview · 37 sec · silent</span>
+                <a class="banners-text-link" href="media/worldbuilding/map-preview.mp4">Open map preview video file</a>
+              </figcaption>
+            </figure>
+          </section>
+
+          <section class="worldbuilding-block worldbuilding-domain" aria-labelledby="worldbuilding-domain-title">
+            <p class="eyebrow">Planned prototype</p>
+            <h5 class="worldbuilding-heading" id="worldbuilding-domain-title">From the adventure to a domain</h5>
+            <p>A domain is the place governed from a stronghold. The overhead study helps us see approaches, landmarks and connections at once. The hero’s adventure is planned in first person.</p>
+            <ol class="worldbuilding-journey" aria-label="Planned relationship between the adventure, stronghold and neighbouring player">
+              <li><h5>Adventure location</h5><p>Explore in first person and complete the adventure that leads to earning a stronghold.</p></li>
+              <li><span class="worldbuilding-arrow" aria-hidden="true">→</span><h5>Earned stronghold</h5><p>Take ownership and make one meaningful decision as its ruler.</p></li>
+              <li><span class="worldbuilding-arrow" aria-hidden="true">→</span><h5>Neighbouring player</h5><p>Have one interaction between the new ruler and a neighbouring player.</p></li>
+            </ol>
+            <p class="worldbuilding-diagram-note">Design diagram showing the planned relationship between locations and decisions.</p>
+            <p>The fortification is a visible landmark. The prototype’s territory boundaries, ownership state and multiplayer connection are planned. Kingdom formation and survival belong to the later game vision.</p>
+          </section>
         </section>
 
         <section class="banners-block banners-vision" aria-labelledby="banners-vision-title">
