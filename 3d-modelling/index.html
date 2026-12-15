@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>3D Modelling Skills – Ipswich Docks | Talent Pool IO</title>
+  <meta name="description" content="Explore an interactive 3D model of Ipswich Docks. See how Talent Pool IO used airborne LiDAR, Ordnance Survey maps, Python and WebGL to build the waterfront.">
+  <meta name="theme-color" content="#0d1f2a">
+  <link rel="canonical" href="https://ai.talent-pool.io/3d-modelling/">
+  <link rel="icon" type="image/png" sizes="32x32" href="../icon-32-transparent.png">
+  <link rel="apple-touch-icon" href="../icon-180-transparent.png">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Ipswich Docks in 3D | Talent Pool IO">
+  <meta property="og:url" content="https://ai.talent-pool.io/3d-modelling/">
+  <meta property="og:description" content="Orbit the waterfront, zoom in on the yachts and switch from the survey to the finished 3D scene.">
+  <meta property="og:image" content="https://ai.talent-pool.io/3d-modelling/media/share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="A 3D view across Ipswich marina to the Old Custom House and the brick quayside buildings">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="modelling.css">
+  <script type="module" src="viewer.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="box-icon" viewBox="0 0 24 24"><path d="m12 2 9 5v10l-9 5-9-5V7Zm0 20V12L3 7m9 5 9-5"/></symbol>
+    <symbol id="stack-icon" viewBox="0 0 24 24"><path d="m12 2 10 5-10 5L2 7Zm10 10-10 5-10-5m20 5-10 5-10-5"/></symbol>
+    <symbol id="down-icon" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="arrow-icon" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="plus-icon" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></symbol>
+    <symbol id="minus-icon" viewBox="0 0 24 24"><path d="M4 12h16"/></symbol>
+    <symbol id="expand-icon" viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/></symbol>
+    <symbol id="reduce-icon" viewBox="0 0 24 24"><path d="M4 9h5V4m6 0v5h5m0 6h-5v5m-6 0v-5H4"/></symbol>
+    <symbol id="reset-icon" viewBox="0 0 24 24"><path d="M4 4v6h6M4 10a8 8 0 1 1 .6 6"/></symbol>
+    <symbol id="close-icon" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+    <symbol id="pin-icon" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12s-8-7-8-12a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.8"/></symbol>
+    <symbol id="camera-icon" viewBox="0 0 24 24"><path d="M2 8q0-2 2-2h3l2-3h6l2 3h3q2 0 2 2v10q0 2-2 2H4q-2 0-2-2Z"/><circle cx="12" cy="13" r="4"/></symbol>
+    <symbol id="split-icon" viewBox="0 0 24 24"><path d="M12 2v20M8 6H3v12h5m8 0h5V6h-5"/></symbol>
+    <symbol id="drag-icon" viewBox="0 0 24 24"><path d="m8 8-4 4 4 4m8-8 4 4-4 4"/></symbol>
+    <symbol id="orbit-icon" viewBox="0 0 24 24"><path d="M10 18c-5-.6-8-3-8-6 0-4 4-6 10-6s10 2 10 6c0 2.2-1.2 4.2-4 5.1M8 15l3 3-3 3"/><circle cx="12" cy="12" r="2"/></symbol>
+  </svg>
+
+  <header class="site-head">
+    <div class="shell head-row">
+      <a class="brand" href="../" aria-label="Talent Pool IO homepage">
+        <svg viewBox="0 0 36 36" aria-hidden="true"><path d="M18 2 33 10.2v15.6L18 34 3 25.8V10.2L18 2Zm0 32V18L3 10.2M18 18l15-7.8M3 15.4l15 8 15-8M3 20.6l15 8 15-8M10.5 6.1l15 8M25.5 6.1l-15 8"/></svg>
+        <span>Talent Pool <b>IO</b></span>
+      </a>
+      <nav aria-label="Case study">
+        <a href="#model" aria-current="location">Model</a>
+        <a href="#method">Method</a>
+        <a href="#sources">Sources</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="model" aria-labelledby="title">
+      <div class="shell">
+        <div class="intro">
+          <div>
+            <p class="kicker"><span class="marker"></span>3D Modelling Skills</p>
+            <h1 id="title">Ipswich Docks</h1>
+          </div>
+          <p class="intro-copy">We built this stretch of the River Orwell from open LiDAR data and Ordnance Survey maps. Explore the marina and switch layers to see how the survey became a 3D scene.</p>
+        </div>
+        <div id="explorer" data-state="preview" aria-label="Interactive model of Ipswich Docks" role="region">
+          <div id="stage">
+            <picture id="cover">
+              <source media="(max-width: 640px)" srcset="media/portrait.webp">
+              <img src="media/cover.webp" width="1920" height="804" alt="Model of the Ipswich waterfront, with yachts in the Wet Dock and the Old Custom House on the far quay" fetchpriority="high">
+            </picture>
+            <canvas id="world" tabindex="-1" aria-label="3D view of Ipswich Docks" aria-describedby="controls keys"></canvas>
+            <span class="sr-only" id="keys">Use the arrow keys to orbit and Shift with an arrow to pan. Plus and minus zoom. Enter samples the centre point. Home restores the last viewpoint. Escape returns to page scrolling.</span>
+            <div class="scene-ui" id="tools" hidden>
+              <div class="layers floating">
+                <label class="layer-select">
+                  <svg aria-hidden="true"><use href="#stack-icon"/></svg>
+                  <select id="surface" aria-label="Model layer">
+                    <option value="detail">Textured 3D</option>
+                    <option value="blocks">Building forms</option>
+                    <option value="ground">Bare terrain</option>
+                    <option value="dsm">Laser surface</option>
+                    <option value="past">c. 1400</option>
+                  </select>
+                  <svg aria-hidden="true"><use href="#down-icon"/></svg>
+                </label>
+                <button id="compare" type="button" aria-pressed="false" title="Compare with the textured model" aria-label="Compare layers"><svg aria-hidden="true"><use href="#split-icon"/></svg><span>Compare</span></button>
+              </div>
+              <button class="floating" type="button" id="fullscreen" aria-label="Full screen" title="Full screen"><svg aria-hidden="true"><use href="#expand-icon"/></svg></button>
+              <div class="zoom floating" role="group" aria-label="Camera controls">
+                <button id="zoom-in" type="button" title="Zoom in" aria-label="Zoom in"><svg aria-hidden="true"><use href="#plus-icon"/></svg></button>
+                <button id="zoom-out" type="button" title="Zoom out" aria-label="Zoom out"><svg aria-hidden="true"><use href="#minus-icon"/></svg></button>
+                <button id="reset" type="button" title="Reset camera" aria-label="Reset camera"><svg aria-hidden="true"><use href="#reset-icon"/></svg></button>
+              </div>
+              <div class="scale" aria-hidden="true"><span id="scale-caption"></span><i id="scale-line"></i></div>
+              <div id="tip" aria-live="polite" hidden></div>
+              <div id="divider" role="slider" tabindex="0" aria-label="Move layer comparison" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" hidden><span><svg aria-hidden="true"><use href="#drag-icon"/></svg></span></div>
+              <div id="layer-note" hidden></div>
+              <div id="reading" class="floating" aria-live="polite" hidden>
+                <button type="button" aria-label="Close survey reading" id="close-reading"><svg aria-hidden="true"><use href="#close-icon"/></svg></button>
+                <b>Survey heights</b>
+                <p id="position"></p>
+                <dl><div><dt>Ground</dt><dd id="read-ground"></dd></div><div><dt>Surface</dt><dd id="read-surface"></dd></div></dl>
+                <p id="reading-note"></p>
+              </div>
+            </div>
+            <div class="start" id="entry" hidden>
+              <button type="button" id="launch"><svg aria-hidden="true"><use href="#box-icon"/></svg><span>Explore in 3D</span></button>
+              <p id="download-size">17.2 MB</p>
+            </div>
+            <p id="progress" role="status" hidden></p>
+            <noscript><p>Enable JavaScript to explore the model. The images below show the same scene.</p></noscript>
+          </div>
+          <div class="control-bar" hidden id="camera-bar">
+            <div id="views" role="group" aria-label="Viewpoints">
+              <svg aria-hidden="true"><use href="#camera-icon"/></svg>
+              <button type="button" data-view="marina" aria-pressed="true">Marina</button>
+              <button type="button" data-view="house" aria-pressed="false">Custom House</button>
+              <button type="button" data-view="yachts" aria-pressed="false">Yachts</button>
+              <button type="button" data-view="east" aria-pressed="false">East quay</button>
+              <button type="button" data-view="overview" aria-pressed="false">Overview</button>
+            </div>
+            <p id="controls"><svg aria-hidden="true"><use href="#orbit-icon"/></svg><span id="hints">Drag to orbit &nbsp;·&nbsp; Shift-drag to pan &nbsp;·&nbsp; Scroll to zoom &nbsp;·&nbsp; Click to inspect</span></p>
+          </div>
+        </div>
+        <p id="notice" role="status" hidden></p>
+        <dl class="facts">
+          <div><dt>Area modelled</dt><dd>960 × 640 <span>m</span></dd></div>
+          <div><dt>One-metre cells</dt><dd>614,400</dd></div>
+          <div><dt>Building footprints</dt><dd>228</dd></div>
+          <div><dt>Modelled boats</dt><dd>243</dd></div>
+        </dl>
+      </div>
+    </section>
+    <section class="shell process section" id="method" aria-labelledby="method-title">
+      <p class="kicker"><span class="marker"></span>How we built it</p>
+      <h2 id="method-title">From laser scan to waterfront</h2>
+      <div class="process-layout">
+        <figure class="step-picture">
+          <img id="process-image" loading="lazy" src="media/process-dsm.webp" alt="Laser surface of the Wet Dock showing the height of buildings and boats above the ground" width="1300" height="925">
+          <figcaption><span id="step-label">01 / 04</span><span id="step-title">Last-return laser surface</span></figcaption>
+        </figure>
+        <div id="steps">
+          <details open data-shot="dsm" data-caption="Last-return laser surface" data-alt="Laser surface of the Wet Dock showing the height of buildings and boats above the ground">
+            <summary><span>01</span>Read the laser survey</summary>
+            <p>An airborne laser survey measures heights across a landscape. We used two Environment Agency grids. One estimates bare ground. The other includes roofs, tree canopies and objects in the marina.</p>
+            <p>We aligned 614,400 one-metre cells from each grid with Ordnance Survey mapping in British National Grid coordinates.</p>
+          </details>
+          <details data-shot="ground" data-caption="Bare ground and mapped water" data-alt="The identical view with the buildings removed, showing the water, low quay and road outlines">
+            <summary><span>02</span>Build the terrain</summary>
+            <p>We joined survey points into a surface of triangles. Flat areas need fewer triangles than steep slopes, so the terrain stays detailed around the quays.</p>
+            <p>We gave the enclosed dock and tidal channel separate water levels. The laser readings over water cannot tell us the depth of the riverbed.</p>
+          </details>
+          <details data-shot="blocks" data-caption="Footprints with estimated roof heights" data-alt="Extruded building outlines and raised returns in the marina before the detailed modelling pass">
+            <summary><span>03</span>Estimate building shapes</summary>
+            <p>We compared surface and ground heights inside each mapped footprint. We filtered out isolated high points and looked for clusters that indicated taller sections of roof.</p>
+            <p>That gave us 228 footprints with enough evidence to estimate a building volume. Streets, quays and each new layer stay in the same coordinate system.</p>
+          </details>
+          <details data-shot="detail" data-caption="Textured model with shadows and reflections" data-alt="Complete model of the marina, with tiled roofs, glazed façades and individual boats">
+            <summary><span>04</span>Give the scene detail</summary>
+            <p>We wrote rules for building façades, pitched roofs and balconies. Python drew the materials, varying brick colour, mortar, window reflections and roof tiles. The model holds 20 texture images and 23 materials.</p>
+            <p>In the browser, sunlight casts shadows and a second view of the scene supplies the reflections on the water.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="shell section studies" aria-labelledby="study-title">
+      <p class="kicker"><span class="marker"></span>Close up</p>
+      <h2 id="study-title">Two details worth a closer look</h2>
+      <div class="diptych">
+        <article>
+          <img loading="lazy" src="media/house.webp" width="1300" height="845" alt="Red brick model of the Old Custom House, with a clock tower, paired stone stairs and a sailing boat beside the quay">
+          <h3>The Old Custom House</h3>
+          <p>A footprint gives the outline of a building. To model the clock tower, the columns facing the dock and the two flights of stone steps, we used Historic England’s listing and aerial views of Ipswich.</p>
+          <a href="#model" data-camera="house">Inspect the architecture <svg aria-hidden="true"><use href="#arrow-icon"/></svg></a>
+        </article>
+        <article>
+          <img loading="lazy" src="media/yachts.webp" width="1300" height="845" alt="Modelled yachts and launches with teak decking, dark fabric covers and rigging beside the floating pontoons">
+          <h3>The marina</h3>
+          <p>Patterns in the surface grid helped us place 22 runs of pontoons. We fitted 243 boats into the berths, checking each hull for collisions. The boat types, colours and rigging are illustrative. The count describes this model.</p>
+          <a href="#model" data-camera="yachts">Explore the boats <svg aria-hidden="true"><use href="#arrow-icon"/></svg></a>
+        </article>
+      </div>
+    </section>
+
+    <section class="technical" aria-labelledby="tech-title">
+      <div class="shell technical-inner">
+        <div>
+          <p class="kicker"><span class="marker"></span>Tools &amp; checks</p>
+          <h2 id="tech-title">Under the surface</h2>
+          <p>All the layers share an origin, and one model unit equals one metre. That lets us compare the original survey with the 3D result at the same point.</p>
+        </div>
+        <dl class="stack">
+          <div><dt>Geospatial analysis</dt><dd>Python, Rasterio and Shapely handle the height grids and mapped outlines. NumPy and SciPy filter the survey and locate groups of elevated points.</dd></div>
+          <div><dt>Geometry &amp; materials</dt><dd>pydelatin turns the terrain grid into a triangle mesh. Custom Python code builds the objects, and Pillow and NumPy draw the textures.</dd></div>
+          <div><dt>Real-time rendering</dt><dd>We export glTF 2.0 binary files (GLB). A JavaScript viewer renders them with WebGL 2 and GLSL shaders. We also tested the GLBs in Godot 4.</dd></div>
+          <div><dt>Terrain check</dt><dd>At every one-metre cell centre, the modern terrain mesh stays within 7.5 cm of the prepared grid. This measures the effect of simplifying the mesh. The survey and modelled buildings have their own uncertainties.</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="section sources shell" id="sources" aria-labelledby="sources-title">
+      <div>
+        <p class="kicker"><span class="marker"></span>Project references</p>
+        <h2 id="sources-title">Data &amp; sources</h2>
+        <p>The survey combines flights from different years. The map outlines come from October 2026. Together they give us a geographical foundation. Roof forms, façades, vehicles and vegetation involve interpretation.</p>
+      </div>
+      <div class="references">
+        <h3>Environment Agency</h3>
+        <p>2022 LiDAR composites at 1 m resolution. Survey records for this area span 2018, 2020 and 2021.</p>
+        <a href="https://environment.data.gov.uk/dataset/13787b9a-26a4-4775-8523-806d13af58fc">Digital terrain model</a>
+        <a href="https://environment.data.gov.uk/dataset/9ba4d5ac-d596-445a-9056-dae3ddec0178">Last-return surface model</a>
+        <h3>Ordnance Survey</h3>
+        <p>Water edges, foreshore, roads and building outlines.</p>
+        <a href="https://docs.os.uk/os-downloads/products/maps-and-imagery-portfolio/os-openmap-local/os-openmap-local-overview">OS OpenMap – Local</a>
+        <h3>Architectural references</h3>
+        <p>We used the listing and photographs as visual references. The textures and geometry were created in code.</p>
+        <a href="https://historicengland.org.uk/listing/the-list/list-entry/1374818">Historic England · Old Custom House</a>
+        <a href="https://www.webbaviation.co.uk/aerial/index.php?%2Fcategory%2F120">Ipswich aerial views · Jonathan C. K. Webb</a>
+        <h3>A possible shoreline around 1400</h3>
+        <p>The c. 1400 layer explores the river before the Wet Dock. Suffolk’s archaeological reconstruction guided the broad shape of the river. We drew the dashed bank by hand and blended it into the modern terrain after smoothing it. The shoreline, land heights and tide are hypotheses. This view shows terrain only.</p>
+        <a href="https://heritage.suffolk.gov.uk/media/pdfs/ipswich_1974-1990_excavation_archive_signposting_v1.1_accessibleversion.pdf#page=14">Suffolk County Council · Ipswich excavation archive, p. 13 (PDF)</a>
+      </div>
+      <div class="attribution">
+        <p>© Environment Agency copyright and/or database right 2022. All rights reserved. Contains Ordnance Survey data © Crown copyright and database right 2026.</p>
+        <p>Environment Agency and Ordnance Survey data are available under the <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/">Open Government Licence v3.0</a>.</p>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="shell foot-row">
+      <a href="../" class="brand">Talent Pool <b>IO</b></a>
+      <a href="../gaming/">Gaming</a>
+      <a href="../">Talent Pool homepage <span aria-hidden="true">↗</span></a>
+    </div>
+  </footer>
+</body>
+</html>
