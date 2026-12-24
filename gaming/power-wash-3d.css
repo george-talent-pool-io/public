@@ -1,0 +1,35 @@
+* { box-sizing: border-box }
+:root { color-scheme: light; --sea:#006163; --navy:#082441; --line:#c8dcdf; --ink:#20364c }
+body { margin:0; background:#f3f9f9; color:var(--ink); font:1.0625rem/1.6 system-ui, sans-serif; overflow-wrap:anywhere }
+header { background:var(--navy); color:white; border-bottom:.3rem solid #45e1dc }
+header nav { max-width:72rem; margin:auto; display:flex; justify-content:space-between; gap:1rem; padding:1.1rem clamp(1rem,4vw,3rem); align-items:center; flex-wrap:wrap }
+nav a { font-size:1rem }
+a { color:var(--sea); font-weight:650; text-underline-offset:.21em }
+a:focus-visible { outline:.18rem solid #ce7500; outline-offset:.28rem }
+header a { color:#94f9ec }
+header .brand { font-weight:850; font-size:1.3rem; color:white; text-decoration:none; letter-spacing:-.04em }
+.brand b { color:#ffda89 }
+main { max-width:52rem; margin:auto; padding:clamp(1.1rem,5vw,3rem); background:white; border-inline:1px solid #ddecec }
+h1,h2,h3,summary { line-height:1.17; color:var(--navy); text-wrap:balance }
+h1 { margin:.24em 0 .4em; font-weight:800; font-size:clamp(2.3rem,6vw,3.75rem); letter-spacing:-.045em }
+h2 { font-size:1.65rem; margin:1.35em 0 .5em; letter-spacing:-.025em }
+h3 { font-size:1.14rem; margin:1.3rem 0 .4rem }
+p { margin:.5rem 0 1rem }
+ul,ol { padding:0 0 0 1.4rem }
+li { margin-bottom:.48rem }
+small,.meta { color:#4c6477; font-size:.94rem }
+.kicker { margin:0; text-transform:uppercase; font-weight:800; font-size:.85rem; letter-spacing:.09em; color:var(--sea) }
+.note { padding:1.2rem 1.4rem; border:1px solid #9dd4d0; border-left:.35rem solid #009087; border-radius:.9rem; background:#ebfaf7; margin:1.7rem 0 }
+.note h2 { margin:.2rem 0 .6rem }
+.note>:last-child { margin-bottom:0 }
+section { scroll-margin-top:1rem }
+.links { display:flex; flex-wrap:wrap; gap:.75rem 1.4rem; margin:1.6rem 0; padding:1.1rem 0; border-block:1px solid var(--line) }
+footer { max-width:48rem; margin:1rem auto 3rem; padding:0 1rem; color:#4c6477; font-size:.98rem }
+@media (prefers-color-scheme:dark) {
+ :root {color-scheme:dark; --sea:#81ebe4; --ink:#e4f1fa; --line:#406480}
+ body {background:#061525}
+ main {background:#10243a; border-color:#254059}
+ .note {background:#153a43}
+ h1,h2,h3 {color:#fff}
+ small,.meta,footer {color:#b7cbd7}
+}

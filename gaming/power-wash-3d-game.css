@@ -1,0 +1,25 @@
+main {max-width:72rem; padding-block:0 1rem}
+.intro {display:grid; grid-template-columns:1.5fr 1fr; gap:clamp(1.5rem,4vw,4rem); align-items:center; margin-bottom:3rem; padding-top:3rem}
+h1 {font-size:clamp(3.1rem,6.7vw,5.9rem); line-height:.97; letter-spacing:-.06em}
+.intro p:not(.kicker,.meta) {font-size:clamp(1.12rem,2vw,1.43rem); line-height:1.45; max-width:32em}
+.intro figure {max-width:20rem; margin:auto; transform:rotate(2.5deg)}
+figure {margin:0}
+img {width:100%; height:auto; display:block; border-radius:1.3rem; box-shadow:0 12px 24px -10px #00294244; border:3px solid #092743}
+.stores,.shelf {display:flex; gap:1rem; flex-wrap:wrap; margin:1.8rem 0 1rem}
+.stores a {padding:.85rem 1.3rem; border-radius:2rem; font-weight:750; color:#05243a; text-decoration:none; background:#53e4d8}
+.stores a:hover {background:#ffc56e}
+.shelf {gap:clamp(1.2rem,3vw,2rem); margin:1.8rem 0 2.7rem}
+.shelf figure {flex:1 1 12rem}
+figcaption {font-weight:650; line-height:1.35; padding-top:.9rem}
+.features h2 {font-size:clamp(2rem,4vw,2.8rem); margin:.3em 0}
+@media(max-width:42rem) {
+ .intro {grid-template-columns:1fr; padding-top:1.6rem; margin-bottom:2.8rem}
+ .intro figure,.shelf figure {max-width:min(77vw,18rem); margin-inline:auto}
+ .shelf {gap:2rem}
+ .stores {margin-top:1.1rem}
+}
+@media(max-width:32rem) {
+ header nav {justify-content:flex-start; gap:.12rem clamp(.9rem,6vw,1.7rem); padding-block:.9rem .4rem}
+ header .brand {flex-basis:100%}
+ header nav a:not(.brand) {padding-block:.65rem}
+}
